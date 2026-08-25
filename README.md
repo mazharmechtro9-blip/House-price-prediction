@@ -2,6 +2,12 @@
 
 This is a regression project where I tried to predict house prices using a few basic features like area income, house age, number of rooms and population. Dataset is the USA_Housing dataset from Kaggle (5000 rows).
 
+## Live App
+
+I built a simple web app using Streamlit where you can enter house details and get an instant price estimate.
+
+Live demo: https://house-price-prediction-zxew225ksc6zdhrynjzyiw.streamlit.app/
+
 ## What I did
 
 I cleaned the data first and checked for missing values. Dropped the Address column since it was just text and not useful for prediction. Then I scaled the features and split the data into training and testing sets.
