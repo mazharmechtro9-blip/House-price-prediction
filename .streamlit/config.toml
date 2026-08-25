@@ -1,0 +1,1 @@
+toml [theme] base = "dark" primaryColor = "#C9A227" backgroundColor = "#12161D" secondaryBackgroundColor = "#1B212B" textColor = "#EDE9DF" font = "sans serif
